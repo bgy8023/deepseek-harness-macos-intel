@@ -1,9 +1,10 @@
 name: Rebuild upstream release for Intel macOS
 
 on:
-  schedule:
-    # Daily at 00:00 UTC — checks for a new upstream tag worth rebuilding.
-    - cron: '0 0 * * *'
+  # 2026-12-04 停用自动定时构建，保留手动触发（workflow_dispatch）
+  # schedule:
+  #   # Daily at 00:00 UTC — checks for a new upstream tag worth rebuilding.
+  #   - cron: '0 0 * * *'
   workflow_dispatch:
     inputs:
       tag:
